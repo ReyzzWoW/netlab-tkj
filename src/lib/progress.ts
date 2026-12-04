@@ -39,7 +39,8 @@ export interface Badge { id: string; name: string; desc: string; goal: number; v
 export const BADGES: Badge[] = [
   { id: "first", name: "Link Up", desc: "Dapatkan XP pertamamu", goal: 1, value: (p) => Object.keys(p.awards).length },
   { id: "reader", name: "Kutu Buku", desc: "Selesaikan 3 materi", goal: 3, value: (p) => countAwards(p, "materi:") },
-  { id: "scholar", name: "Khatam Materi", desc: "Selesaikan 6 materi", goal: 6, value: (p) => countAwards(p, "materi:") },
+  { id: "scholar", name: "Khatam Materi", desc: "Selesaikan seluruh 16 materi", goal: 16, value: (p) => countAwards(p, "materi:") },
+  { id: "cyber", name: "Cyber Defender", desc: "Selesaikan materi Keamanan & Cybersecurity", goal: 2, value: (p) => (p.awards["materi:security"] ? 1 : 0) + (p.awards["materi:cybersecurity"] ? 1 : 0) },
   { id: "ping", name: "Reply From", desc: "Ping sukses di Playground", goal: 1, value: (p) => countAwards(p, "playground:") },
   { id: "subnet", name: "Raja Subnet", desc: "Jawab 5 soal subnetting", goal: 5, value: (p) => countAwards(p, "subnet:") },
   { id: "crimp", name: "Juru Crimping", desc: "Rakit kabel straight dan crossover", goal: 2, value: (p) => countAwards(p, "kabel:") },

@@ -9,7 +9,7 @@ export default function MateriPage() {
   const { progress } = useStore();
   return (
     <>
-      <PageHeader title="Materi" desc="Enam modul berurutan, dari alamat IP sampai konfigurasi router." />
+      <PageHeader title="Materi Learning Path" desc={`${materials.length} modul pembelajaran terstruktur, dari fundamental jaringan, routing, hingga cybersecurity.`} />
       <ol className="divide-y divide-line rounded-lg border border-line bg-panel">
         {materials.map((m, i) => (
           <li key={m.slug}>

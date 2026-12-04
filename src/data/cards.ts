@@ -36,4 +36,28 @@ export const cards: Card[] = [
   {"id": "VLAN", "group": "Konsep", "term": "VLAN", "meaning": "Pemisahan jaringan logis pada switch."},
   {"id": "Topologi Star", "group": "Konsep", "term": "Topologi Star", "meaning": "Semua perangkat terhubung ke satu pusat."},
   {"id": "Routing", "group": "Konsep", "term": "Routing", "meaning": "Proses memilih jalur menuju jaringan tujuan."},
+
+  {"id": "Ransomware", "group": "Keamanan", "term": "Ransomware", "meaning": "Malware yang mengenkripsi data korban dan meminta tebusan untuk membukanya."},
+  {"id": "MitM", "group": "Keamanan", "term": "Man-in-the-Middle", "meaning": "Serangan penyadapan komunikasi di antara dua pihak yang saling terhubung."},
+  {"id": "MFA", "group": "Keamanan", "term": "MFA (2FA)", "meaning": "Autentikasi berlapis menggunakan lebih dari satu metode verifikasi identitas."},
+  {"id": "IDS / IPS", "group": "Keamanan", "term": "IDS / IPS", "meaning": "Sistem pendeteksi dan pencegah intrusi lalu lintas jaringan berbahaya."},
+  {"id": "DMZ", "group": "Keamanan", "term": "DMZ", "meaning": "Zona jaringan penyangga yang memisahkan server publik dari jaringan internal."},
+  {"id": "OSPF", "group": "Konsep", "term": "OSPF", "meaning": "Protokol dynamic routing link-state yang memilih jalur tercepat berdasarkan cost."},
+  {"id": "Trunk 802.1Q", "group": "Konsep", "term": "Trunk (802.1Q)", "meaning": "Jalur penghubung antar switch/router yang membawa lalu lintas banyak VLAN."},
+
+  {"id": "Hydra", "group": "Keamanan", "term": "Hydra", "meaning": "Tool pengujian penetrasi untuk uji brute-force kata sandi layanan jaringan (SSH, FTP, dll)."},
+  {"id": "SSH Hardening", "group": "Keamanan", "term": "SSH Hardening", "meaning": "Praktik penguatan konfigurasi SSH seperti nonaktifkan root login dan pakai key-based auth."},
+  {"id": "UFW", "group": "Keamanan", "term": "UFW (Uncomplicated Firewall)", "meaning": "Antarmuka manajemen firewall bawaan Linux untuk menyaring trafik jaringan."},
+  {"id": "Fail2ban", "group": "Keamanan", "term": "Fail2ban", "meaning": "Layanan Linux yang memblokir IP penyerang setelah gagal login beruntun."},
+
+  {"id": "WireGuard", "group": "Keamanan", "term": "WireGuard", "meaning": "Protokol VPN modern yang ringan dan cepat menggunakan UDP port 51820."},
+  {"id": "Site-to-Site VPN", "group": "Keamanan", "term": "Site-to-Site VPN", "meaning": "Terowongan terenkripsi yang menghubungkan jaringan lokal antar dua lokasi/kantor secara permanen."},
+  {"id": "DNSSEC", "group": "Keamanan", "term": "DNSSEC", "meaning": "Ekstensi keamanan DNS menggunakan tanda tangan kriptografis untuk mencegah pemalsuan IP."},
+  {"id": "DNS Sinkhole", "group": "Keamanan", "term": "DNS Sinkhole", "meaning": "Teknik memblokir domain berbahaya/iklan dengan mengarahkannya ke alamat IP kosong (0.0.0.0)."},
+  {"id": "OTDR", "group": "Media", "term": "OTDR", "meaning": "Alat ukur fiber optik untuk mendeteksi jarak putus kabel dan titik redaman lewat pantulan cahaya."},
+  {"id": "OPM", "group": "Media", "term": "OPM (Optical Power Meter)", "meaning": "Alat pengukur kekuatan sinyal daya terima optik dalam satuan dBm."},
+  {"id": "OLT & ONT", "group": "Media", "term": "OLT & ONT", "meaning": "OLT adalah perangkat sentral ISP, sedangkan ONT adalah modem optik di sisi pelanggan FTTH."},
+  {"id": "QoS", "group": "Konsep", "term": "QoS (Quality of Service)", "meaning": "Manajemen prioritas dan pembatasan bandwidth jaringan (seperti Simple Queue di MikroTik)."},
+  {"id": "SNMP", "group": "Protokol", "term": "SNMP", "meaning": "Protokol pemantauan kesehatan dan trafik perangkat jaringan (port UDP 161/162)."},
+  {"id": "Proxmox VE", "group": "Perangkat", "term": "Proxmox VE", "meaning": "Platform virtualisasi server bare-metal untuk menjalankan Virtual Machine dan Container."},
 ];
