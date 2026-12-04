@@ -1,0 +1,9 @@
+export const osiLayers = [
+  { n: 7, name: "Application", pdu: "Data", role: "Antarmuka layanan jaringan untuk aplikasi.", protocols: "HTTP, DNS, SMTP, FTP", devices: "Gateway aplikasi, proxy", trouble: "Cek layanan server dan konfigurasi aplikasi.", analogy: "Isi surat yang ingin kamu sampaikan." },
+  { n: 6, name: "Presentation", pdu: "Data", role: "Mengubah format, kompresi, dan enkripsi.", protocols: "TLS (sering digolongkan di sini), JPEG, ASCII", devices: "Dikerjakan perangkat lunak", trouble: "Cek format data dan sertifikat.", analogy: "Menerjemahkan dan menyandikan surat." },
+  { n: 5, name: "Session", pdu: "Data", role: "Membuka, menjaga, dan menutup sesi.", protocols: "RPC, NetBIOS", devices: "Dikerjakan perangkat lunak", trouble: "Cek sesi login yang putus.", analogy: "Mengatur kapan percakapan mulai dan selesai." },
+  { n: 4, name: "Transport", pdu: "Segment", role: "Pengiriman antar aplikasi memakai nomor port.", protocols: "TCP, UDP", devices: "Firewall layer 4", trouble: "Cek port terbuka dan aturan firewall.", analogy: "Memilih kurir tercatat (TCP) atau kilat tanpa resi (UDP)." },
+  { n: 3, name: "Network", pdu: "Packet", role: "Pengalamatan logis dan pemilihan jalur.", protocols: "IP, ICMP, OSPF", devices: "Router, switch layer 3", trouble: "Cek IP, subnet mask, gateway, dan routing.", analogy: "Alamat rumah dan rute antar kota." },
+  { n: 2, name: "Data Link", pdu: "Frame", role: "Pengiriman dalam satu jaringan lokal memakai MAC.", protocols: "Ethernet, 802.11, VLAN (802.1Q)", devices: "Switch, bridge, NIC", trouble: "Cek VLAN, tabel MAC, dan ARP.", analogy: "Kurir lokal yang mengantar dalam satu komplek." },
+  { n: 1, name: "Physical", pdu: "Bit", role: "Mengubah bit menjadi sinyal listrik, cahaya, atau radio.", protocols: "1000BASE-T, DSL", devices: "Kabel, hub, repeater", trouble: "Cek kabel, lampu indikator, dan daya.", analogy: "Jalan yang dilewati kurir." },
+];
